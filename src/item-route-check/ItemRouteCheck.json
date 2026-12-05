@@ -1,0 +1,20 @@
+{
+  "game": "LE1",
+  "files": [
+    {
+      "filename": "SFXGame.pcc",
+      "changes": [
+        {
+          "entryname": "WAR_CheatManager",
+          "assetupdate": { "assetname": "WAR_CheckCode.pcc", "entryname": "WAR_CheatManager", "canmergeasnew": true }
+        },
+        {
+          "entryname": "Default__BioPlayerController",
+          "propertyupdates": [
+            { "propertyname": "CheatClass", "propertytype": "ObjectProperty", "propertyvalue": "WAR_CheatManager" }
+          ]
+        }
+      ]
+    }
+  ]
+}

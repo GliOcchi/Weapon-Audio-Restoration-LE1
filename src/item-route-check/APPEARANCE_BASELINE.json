@@ -1,0 +1,1001 @@
+[
+  {
+    "path": "BIOG_WPN_ALL_MASTER_L.Appearance.Assault_Rifle.Default_WPN_ASL_Appr",
+    "cls": "BioAppearanceItemWeapon",
+    "index": 1842,
+    "size": 3680,
+    "properties": [
+      {
+        "name": "m_vfxSpecs",
+        "type": "ArrayProperty\u00601",
+        "items": [
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_appearance",
+                "type": "ObjectProperty",
+                "value": "4479",
+                "resolved": "BIOG_V_C_Weapons_Z.01_Generic.ASL_Generic_VFX"
+              },
+              {
+                "name": "m_type",
+                "type": "IntProperty",
+                "value": "0",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_appearance",
+                "type": "ObjectProperty",
+                "value": "4479",
+                "resolved": "BIOG_V_C_Weapons_Z.01_Generic.ASL_Generic_VFX"
+              },
+              {
+                "name": "m_type",
+                "type": "IntProperty",
+                "value": "1",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_appearance",
+                "type": "ObjectProperty",
+                "value": "4495",
+                "resolved": "BIOG_V_C_Weapons_Z.05_Cryo.ASL_Cryo_VFX"
+              },
+              {
+                "name": "m_type",
+                "type": "IntProperty",
+                "value": "2",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_appearance",
+                "type": "ObjectProperty",
+                "value": "4479",
+                "resolved": "BIOG_V_C_Weapons_Z.01_Generic.ASL_Generic_VFX"
+              },
+              {
+                "name": "m_type",
+                "type": "IntProperty",
+                "value": "3",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_appearance",
+                "type": "ObjectProperty",
+                "value": "4487",
+                "resolved": "BIOG_V_C_Weapons_Z.03_Fusion.ASL_Fusion_VFX"
+              },
+              {
+                "name": "m_type",
+                "type": "IntProperty",
+                "value": "4",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_appearance",
+                "type": "ObjectProperty",
+                "value": "4491",
+                "resolved": "BIOG_V_C_Weapons_Z.04_HighExplosive.ASL_HighExplosive_VFX"
+              },
+              {
+                "name": "m_type",
+                "type": "IntProperty",
+                "value": "5",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_appearance",
+                "type": "ObjectProperty",
+                "value": "4483",
+                "resolved": "BIOG_V_C_Weapons_Z.02_IonTesla.ASL_IonTesla_VFX"
+              },
+              {
+                "name": "m_type",
+                "type": "IntProperty",
+                "value": "6",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_appearance",
+                "type": "ObjectProperty",
+                "value": "4479",
+                "resolved": "BIOG_V_C_Weapons_Z.01_Generic.ASL_Generic_VFX"
+              },
+              {
+                "name": "m_type",
+                "type": "IntProperty",
+                "value": "7",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_appearance",
+                "type": "ObjectProperty",
+                "value": "4483",
+                "resolved": "BIOG_V_C_Weapons_Z.02_IonTesla.ASL_IonTesla_VFX"
+              },
+              {
+                "name": "m_type",
+                "type": "IntProperty",
+                "value": "8",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_appearance",
+                "type": "ObjectProperty",
+                "value": "4479",
+                "resolved": "BIOG_V_C_Weapons_Z.01_Generic.ASL_Generic_VFX"
+              },
+              {
+                "name": "m_type",
+                "type": "IntProperty",
+                "value": "9",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_appearance",
+                "type": "ObjectProperty",
+                "value": "4499",
+                "resolved": "BIOG_V_C_Weapons_Z.06_Plasma.ASL_Plasma_VFX"
+              },
+              {
+                "name": "m_type",
+                "type": "IntProperty",
+                "value": "10",
+                "resolved": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "m_variants",
+        "type": "ArrayProperty\u00601",
+        "items": [
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_aMaterials",
+                "type": "ArrayProperty\u00601",
+                "items": [
+                  {
+                    "name": "",
+                    "type": "ObjectProperty",
+                    "value": "8892",
+                    "resolved": "BIOG_WPN_ASL_R.ASLa.WPN_ASLa_Mat_1a"
+                  }
+                ]
+              },
+              {
+                "name": "m_oWeaponAnimSet",
+                "type": "ObjectProperty",
+                "value": "1427",
+                "resolved": "BIOG_WPN_A.WPN_ASL_Main"
+              },
+              {
+                "name": "m_oWeaponAnimTree",
+                "type": "ObjectProperty",
+                "value": "1443",
+                "resolved": "biog_animtree_weapon.BIOG_WPN_Main_O"
+              },
+              {
+                "name": "m_oPhysicsAsset",
+                "type": "ObjectProperty",
+                "value": "22325",
+                "resolved": "BIOG_PHY_Weapons_F.PHY_WPN_ASLa"
+              },
+              {
+                "name": "m_oModelMesh",
+                "type": "ObjectProperty",
+                "value": "23022",
+                "resolved": "BIOG_WPN_ASL_R.ASLa.WPN_ASLa_MDL"
+              },
+              {
+                "name": "m_Label",
+                "type": "IntProperty",
+                "value": "0",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_aMaterials",
+                "type": "ArrayProperty\u00601",
+                "items": [
+                  {
+                    "name": "",
+                    "type": "ObjectProperty",
+                    "value": "24973",
+                    "resolved": "BIOG_WPN_ASL_R.ASLd.WPN_ASLd_MAT_1a"
+                  }
+                ]
+              },
+              {
+                "name": "m_oWeaponAnimSet",
+                "type": "ObjectProperty",
+                "value": "24974",
+                "resolved": "BIOG_WPN_A.WPN_ASLd_Main"
+              },
+              {
+                "name": "m_oWeaponAnimTree",
+                "type": "ObjectProperty",
+                "value": "1443",
+                "resolved": "biog_animtree_weapon.BIOG_WPN_Main_O"
+              },
+              {
+                "name": "m_oPhysicsAsset",
+                "type": "ObjectProperty",
+                "value": "24975",
+                "resolved": "BIOG_PHY_Weapons_F.PHY_WPN_ASLd"
+              },
+              {
+                "name": "m_oModelMesh",
+                "type": "ObjectProperty",
+                "value": "24976",
+                "resolved": "BIOG_WPN_ASL_R.ASLd.WPN_ASLd_MDL"
+              },
+              {
+                "name": "m_Label",
+                "type": "IntProperty",
+                "value": "1",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_aMaterials",
+                "type": "ArrayProperty\u00601",
+                "items": [
+                  {
+                    "name": "",
+                    "type": "ObjectProperty",
+                    "value": "24978",
+                    "resolved": "BIOG_WPN_ASL_R.ASLf.WPN_ASLf_MAT_1a"
+                  }
+                ]
+              },
+              {
+                "name": "m_oWeaponAnimSet",
+                "type": "ObjectProperty",
+                "value": "24979",
+                "resolved": "BIOG_WPN_A.WPN_ASLf_Main"
+              },
+              {
+                "name": "m_oWeaponAnimTree",
+                "type": "ObjectProperty",
+                "value": "1443",
+                "resolved": "biog_animtree_weapon.BIOG_WPN_Main_O"
+              },
+              {
+                "name": "m_oPhysicsAsset",
+                "type": "ObjectProperty",
+                "value": "24980",
+                "resolved": "BIOG_PHY_Weapons_F.PHY_WPN_ASLf"
+              },
+              {
+                "name": "m_oModelMesh",
+                "type": "ObjectProperty",
+                "value": "24981",
+                "resolved": "BIOG_WPN_ASL_R.ASLf.WPN_ASLf_MDL"
+              },
+              {
+                "name": "m_Label",
+                "type": "IntProperty",
+                "value": "2",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_aMaterials",
+                "type": "ArrayProperty\u00601",
+                "items": [
+                  {
+                    "name": "",
+                    "type": "ObjectProperty",
+                    "value": "8895",
+                    "resolved": "BIOG_WPN_ASL_R.ASLa.WPN_ASLa_MAT_4a"
+                  }
+                ]
+              },
+              {
+                "name": "m_oWeaponAnimSet",
+                "type": "ObjectProperty",
+                "value": "1427",
+                "resolved": "BIOG_WPN_A.WPN_ASL_Main"
+              },
+              {
+                "name": "m_oWeaponAnimTree",
+                "type": "ObjectProperty",
+                "value": "1443",
+                "resolved": "biog_animtree_weapon.BIOG_WPN_Main_O"
+              },
+              {
+                "name": "m_oPhysicsAsset",
+                "type": "ObjectProperty",
+                "value": "22325",
+                "resolved": "BIOG_PHY_Weapons_F.PHY_WPN_ASLa"
+              },
+              {
+                "name": "m_oModelMesh",
+                "type": "ObjectProperty",
+                "value": "23022",
+                "resolved": "BIOG_WPN_ASL_R.ASLa.WPN_ASLa_MDL"
+              },
+              {
+                "name": "m_Label",
+                "type": "IntProperty",
+                "value": "3",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_aMaterials",
+                "type": "ArrayProperty\u00601",
+                "items": [
+                  {
+                    "name": "",
+                    "type": "ObjectProperty",
+                    "value": "8896",
+                    "resolved": "BIOG_WPN_ASL_R.ASLa.WPN_ASLa_MAT_5a"
+                  }
+                ]
+              },
+              {
+                "name": "m_oWeaponAnimSet",
+                "type": "ObjectProperty",
+                "value": "1427",
+                "resolved": "BIOG_WPN_A.WPN_ASL_Main"
+              },
+              {
+                "name": "m_oWeaponAnimTree",
+                "type": "ObjectProperty",
+                "value": "1443",
+                "resolved": "biog_animtree_weapon.BIOG_WPN_Main_O"
+              },
+              {
+                "name": "m_oPhysicsAsset",
+                "type": "ObjectProperty",
+                "value": "22325",
+                "resolved": "BIOG_PHY_Weapons_F.PHY_WPN_ASLa"
+              },
+              {
+                "name": "m_oModelMesh",
+                "type": "ObjectProperty",
+                "value": "23022",
+                "resolved": "BIOG_WPN_ASL_R.ASLa.WPN_ASLa_MDL"
+              },
+              {
+                "name": "m_Label",
+                "type": "IntProperty",
+                "value": "4",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_aMaterials",
+                "type": "ArrayProperty\u00601",
+                "items": [
+                  {
+                    "name": "",
+                    "type": "ObjectProperty",
+                    "value": "8898",
+                    "resolved": "BIOG_WPN_ASL_R.ASLb.WPN_ASLb_MAT_1a"
+                  }
+                ]
+              },
+              {
+                "name": "m_oWeaponAnimSet",
+                "type": "ObjectProperty",
+                "value": "1428",
+                "resolved": "BIOG_WPN_A.WPN_ASLb_Main"
+              },
+              {
+                "name": "m_oWeaponAnimTree",
+                "type": "ObjectProperty",
+                "value": "1443",
+                "resolved": "biog_animtree_weapon.BIOG_WPN_Main_O"
+              },
+              {
+                "name": "m_oPhysicsAsset",
+                "type": "ObjectProperty",
+                "value": "22326",
+                "resolved": "BIOG_PHY_Weapons_F.PHY_WPN_ASLb"
+              },
+              {
+                "name": "m_oModelMesh",
+                "type": "ObjectProperty",
+                "value": "23023",
+                "resolved": "BIOG_WPN_ASL_R.ASLb.WPN_ASLb_MDL"
+              },
+              {
+                "name": "m_Label",
+                "type": "IntProperty",
+                "value": "5",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_aMaterials",
+                "type": "ArrayProperty\u00601",
+                "items": [
+                  {
+                    "name": "",
+                    "type": "ObjectProperty",
+                    "value": "24983",
+                    "resolved": "BIOG_WPN_ASL_R.ASLz.WPN_ASLz_MAT_1a"
+                  }
+                ]
+              },
+              {
+                "name": "m_oWeaponAnimSet",
+                "type": "ObjectProperty",
+                "value": "24984",
+                "resolved": "BIOG_WPN_A.WPN_ASLz_Main"
+              },
+              {
+                "name": "m_oWeaponAnimTree",
+                "type": "ObjectProperty",
+                "value": "1443",
+                "resolved": "biog_animtree_weapon.BIOG_WPN_Main_O"
+              },
+              {
+                "name": "m_oPhysicsAsset",
+                "type": "ObjectProperty",
+                "value": "24985",
+                "resolved": "BIOG_PHY_Weapons_F.PHY_WPN_ASLz"
+              },
+              {
+                "name": "m_oModelMesh",
+                "type": "ObjectProperty",
+                "value": "24986",
+                "resolved": "BIOG_WPN_ASL_R.ASLz.WPN_ASLz_MDL"
+              },
+              {
+                "name": "m_Label",
+                "type": "IntProperty",
+                "value": "6",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_aMaterials",
+                "type": "ArrayProperty\u00601",
+                "items": [
+                  {
+                    "name": "",
+                    "type": "ObjectProperty",
+                    "value": "24987",
+                    "resolved": "BIOG_WPN_ASL_R.ASLd.WPN_ASLd_MAT_2a"
+                  }
+                ]
+              },
+              {
+                "name": "m_oWeaponAnimSet",
+                "type": "ObjectProperty",
+                "value": "24974",
+                "resolved": "BIOG_WPN_A.WPN_ASLd_Main"
+              },
+              {
+                "name": "m_oWeaponAnimTree",
+                "type": "ObjectProperty",
+                "value": "1443",
+                "resolved": "biog_animtree_weapon.BIOG_WPN_Main_O"
+              },
+              {
+                "name": "m_oPhysicsAsset",
+                "type": "ObjectProperty",
+                "value": "24975",
+                "resolved": "BIOG_PHY_Weapons_F.PHY_WPN_ASLd"
+              },
+              {
+                "name": "m_oModelMesh",
+                "type": "ObjectProperty",
+                "value": "24976",
+                "resolved": "BIOG_WPN_ASL_R.ASLd.WPN_ASLd_MDL"
+              },
+              {
+                "name": "m_Label",
+                "type": "IntProperty",
+                "value": "7",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_aMaterials",
+                "type": "ArrayProperty\u00601",
+                "items": [
+                  {
+                    "name": "",
+                    "type": "ObjectProperty",
+                    "value": "24989",
+                    "resolved": "BIOG_WPN_ASL_R.ASLi.WPN_ASLi_MAT_1a"
+                  }
+                ]
+              },
+              {
+                "name": "m_oWeaponAnimSet",
+                "type": "ObjectProperty",
+                "value": "24990",
+                "resolved": "BIOG_WPN_A.WPN_ASLi_Main"
+              },
+              {
+                "name": "m_oWeaponAnimTree",
+                "type": "ObjectProperty",
+                "value": "1443",
+                "resolved": "biog_animtree_weapon.BIOG_WPN_Main_O"
+              },
+              {
+                "name": "m_oPhysicsAsset",
+                "type": "ObjectProperty",
+                "value": "24991",
+                "resolved": "BIOG_PHY_Weapons_F.PHY_WPN_ASLi"
+              },
+              {
+                "name": "m_oModelMesh",
+                "type": "ObjectProperty",
+                "value": "24992",
+                "resolved": "BIOG_WPN_ASL_R.ASLi.WPN_ASLi_MDL"
+              },
+              {
+                "name": "m_Label",
+                "type": "IntProperty",
+                "value": "8",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_aMaterials",
+                "type": "ArrayProperty\u00601",
+                "items": [
+                  {
+                    "name": "",
+                    "type": "ObjectProperty",
+                    "value": "24994",
+                    "resolved": "BIOG_WPN_ASL_R.ASLn.WPN_ASLn_Mat_1a"
+                  }
+                ]
+              },
+              {
+                "name": "m_oWeaponAnimSet",
+                "type": "ObjectProperty",
+                "value": "24995",
+                "resolved": "BIOG_WPN_A.WPN_ASLn_Main"
+              },
+              {
+                "name": "m_oWeaponAnimTree",
+                "type": "ObjectProperty",
+                "value": "1443",
+                "resolved": "biog_animtree_weapon.BIOG_WPN_Main_O"
+              },
+              {
+                "name": "m_oPhysicsAsset",
+                "type": "ObjectProperty",
+                "value": "24996",
+                "resolved": "BIOG_PHY_Weapons_F.PHY_WPN_ASLn"
+              },
+              {
+                "name": "m_oModelMesh",
+                "type": "ObjectProperty",
+                "value": "24997",
+                "resolved": "BIOG_WPN_ASL_R.ASLn.WPN_ASLn_MDL"
+              },
+              {
+                "name": "m_Label",
+                "type": "IntProperty",
+                "value": "9",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_aMaterials",
+                "type": "ArrayProperty\u00601",
+                "items": [
+                  {
+                    "name": "",
+                    "type": "ObjectProperty",
+                    "value": "24998",
+                    "resolved": "BIOG_WPN_ASL_R.ASLi.WPN_ASLi_MAT_2a"
+                  }
+                ]
+              },
+              {
+                "name": "m_oWeaponAnimSet",
+                "type": "ObjectProperty",
+                "value": "24990",
+                "resolved": "BIOG_WPN_A.WPN_ASLi_Main"
+              },
+              {
+                "name": "m_oWeaponAnimTree",
+                "type": "ObjectProperty",
+                "value": "1443",
+                "resolved": "biog_animtree_weapon.BIOG_WPN_Main_O"
+              },
+              {
+                "name": "m_oPhysicsAsset",
+                "type": "ObjectProperty",
+                "value": "24991",
+                "resolved": "BIOG_PHY_Weapons_F.PHY_WPN_ASLi"
+              },
+              {
+                "name": "m_oModelMesh",
+                "type": "ObjectProperty",
+                "value": "24992",
+                "resolved": "BIOG_WPN_ASL_R.ASLi.WPN_ASLi_MDL"
+              },
+              {
+                "name": "m_Label",
+                "type": "IntProperty",
+                "value": "10",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_aMaterials",
+                "type": "ArrayProperty\u00601",
+                "items": [
+                  {
+                    "name": "",
+                    "type": "ObjectProperty",
+                    "value": "25000",
+                    "resolved": "BIOG_WPN_ASL_R.ASLj.WPN_ASLj_MAT_1a_new"
+                  }
+                ]
+              },
+              {
+                "name": "m_oWeaponAnimSet",
+                "type": "ObjectProperty",
+                "value": "25001",
+                "resolved": "BIOG_WPN_A.WPN_ASLj_Main"
+              },
+              {
+                "name": "m_oWeaponAnimTree",
+                "type": "ObjectProperty",
+                "value": "1443",
+                "resolved": "biog_animtree_weapon.BIOG_WPN_Main_O"
+              },
+              {
+                "name": "m_oPhysicsAsset",
+                "type": "ObjectProperty",
+                "value": "25002",
+                "resolved": "BIOG_PHY_Weapons_F.PHY_WPN_ASLj"
+              },
+              {
+                "name": "m_oModelMesh",
+                "type": "ObjectProperty",
+                "value": "25003",
+                "resolved": "BIOG_WPN_ASL_R.ASLj.WPN_ASLj_MDL"
+              },
+              {
+                "name": "m_Label",
+                "type": "IntProperty",
+                "value": "11",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_aMaterials",
+                "type": "ArrayProperty\u00601",
+                "items": [
+                  {
+                    "name": "",
+                    "type": "ObjectProperty",
+                    "value": "25005",
+                    "resolved": "BIOG_WPN_ASL_R.ASLo.WPN_ASLo_Mat_1a"
+                  }
+                ]
+              },
+              {
+                "name": "m_oWeaponAnimSet",
+                "type": "ObjectProperty",
+                "value": "25006",
+                "resolved": "BIOG_WPN_A.WPN_ASLo_Main"
+              },
+              {
+                "name": "m_oWeaponAnimTree",
+                "type": "ObjectProperty",
+                "value": "1443",
+                "resolved": "biog_animtree_weapon.BIOG_WPN_Main_O"
+              },
+              {
+                "name": "m_oPhysicsAsset",
+                "type": "ObjectProperty",
+                "value": "25007",
+                "resolved": "BIOG_PHY_Weapons_F.PHY_WPN_ASLo"
+              },
+              {
+                "name": "m_oModelMesh",
+                "type": "ObjectProperty",
+                "value": "25008",
+                "resolved": "BIOG_WPN_ASL_R.ASLo.WPN_ASLo_MDL"
+              },
+              {
+                "name": "m_Label",
+                "type": "IntProperty",
+                "value": "12",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_aMaterials",
+                "type": "ArrayProperty\u00601",
+                "items": [
+                  {
+                    "name": "",
+                    "type": "ObjectProperty",
+                    "value": "25010",
+                    "resolved": "BIOG_WPN_ASL_R.ASLl.WPN_ASLl_MAT_1a"
+                  }
+                ]
+              },
+              {
+                "name": "m_oWeaponAnimSet",
+                "type": "ObjectProperty",
+                "value": "25011",
+                "resolved": "BIOG_WPN_A.WPN_ASLl_Main"
+              },
+              {
+                "name": "m_oWeaponAnimTree",
+                "type": "ObjectProperty",
+                "value": "1443",
+                "resolved": "biog_animtree_weapon.BIOG_WPN_Main_O"
+              },
+              {
+                "name": "m_oPhysicsAsset",
+                "type": "ObjectProperty",
+                "value": "25012",
+                "resolved": "BIOG_PHY_Weapons_F.PHY_WPN_ASLl"
+              },
+              {
+                "name": "m_oModelMesh",
+                "type": "ObjectProperty",
+                "value": "25013",
+                "resolved": "BIOG_WPN_ASL_R.ASLl.WPN_ASLl_MDL"
+              },
+              {
+                "name": "m_Label",
+                "type": "IntProperty",
+                "value": "13",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_aMaterials",
+                "type": "ArrayProperty\u00601",
+                "items": [
+                  {
+                    "name": "",
+                    "type": "ObjectProperty",
+                    "value": "25015",
+                    "resolved": "BIOG_WPN_ASL_R.ASLp.WPN_ASLp_Mat_1a"
+                  }
+                ]
+              },
+              {
+                "name": "m_oWeaponAnimSet",
+                "type": "ObjectProperty",
+                "value": "25016",
+                "resolved": "BIOG_WPN_A.WPN_ASLp_Main"
+              },
+              {
+                "name": "m_oWeaponAnimTree",
+                "type": "ObjectProperty",
+                "value": "1443",
+                "resolved": "biog_animtree_weapon.BIOG_WPN_Main_O"
+              },
+              {
+                "name": "m_oPhysicsAsset",
+                "type": "ObjectProperty",
+                "value": "25017",
+                "resolved": "BIOG_PHY_Weapons_F.WPN_PHY_ASLp"
+              },
+              {
+                "name": "m_oModelMesh",
+                "type": "ObjectProperty",
+                "value": "25018",
+                "resolved": "BIOG_WPN_ASL_R.ASLp.WPN_ASLp_MDL"
+              },
+              {
+                "name": "m_Label",
+                "type": "IntProperty",
+                "value": "14",
+                "resolved": null
+              }
+            ]
+          },
+          {
+            "name": "",
+            "type": "StructProperty",
+            "items": [
+              {
+                "name": "m_aMaterials",
+                "type": "ArrayProperty\u00601",
+                "items": [
+                  {
+                    "name": "",
+                    "type": "ObjectProperty",
+                    "value": "25986",
+                    "resolved": "BIOG_WPN_ASL_R.ASLb.WPN_ASLb_MAT_7a"
+                  }
+                ]
+              },
+              {
+                "name": "m_oWeaponAnimSet",
+                "type": "ObjectProperty",
+                "value": "0",
+                "resolved": null
+              },
+              {
+                "name": "m_oWeaponAnimTree",
+                "type": "ObjectProperty",
+                "value": "0",
+                "resolved": null
+              },
+              {
+                "name": "m_oPhysicsAsset",
+                "type": "ObjectProperty",
+                "value": "0",
+                "resolved": null
+              },
+              {
+                "name": "m_oModelMesh",
+                "type": "ObjectProperty",
+                "value": "25018",
+                "resolved": "BIOG_WPN_ASL_R.ASLp.WPN_ASLp_MDL"
+              },
+              {
+                "name": "m_Label",
+                "type": "IntProperty",
+                "value": "15",
+                "resolved": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "m_pDeathVFXControl",
+        "type": "ObjectProperty",
+        "value": "2305",
+        "resolved": "BIOG_WPN_ALL_MASTER_L.Appearance.Assault_Rifle.Default_WPN_ASL_Appr.BioDeathVFXControlBasic_5696"
+      }
+    ]
+  },
+  {
+    "path": "BIOG_WPN_ALL_MASTER_L.Appearance.Assault_Rifle.Default_WPN_ASL_Appr.BioDeathVFXControlBasic_5696",
+    "cls": "BioDeathVFXControlBasic",
+    "index": 2305,
+    "size": 12,
+    "properties": []
+  }
+]
